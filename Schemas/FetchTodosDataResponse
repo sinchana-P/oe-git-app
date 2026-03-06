@@ -1,0 +1,14 @@
+{
+  "id": "IsLqczUbpJTDdKJMjQrip",
+  "name": "FetchTodosDataResponse",
+  "appId": "laavKCcSepuYHuyDzrVzu",
+  "folderId": "tIsfemQDKLUKEJSTODgQP",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "schemaSource": "file",
+    "name": "FetchTodosDataResponse"
+  },
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}

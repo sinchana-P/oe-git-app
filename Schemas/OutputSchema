@@ -1,0 +1,14 @@
+{
+  "id": "JUvJZztCvUEzlzrWqOEup",
+  "name": "OutputSchema",
+  "appId": "laavKCcSepuYHuyDzrVzu",
+  "folderId": "tIsfemQDKLUKEJSTODgQP",
+  "content": {
+    "type": "json-schema",
+    "destination": "source",
+    "schemaSource": "file",
+    "name": "OutputSchema"
+  },
+  "itemType": "appSchemas",
+  "gitEnabled": true
+}
